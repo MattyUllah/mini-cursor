@@ -1,1 +1,2 @@
 # Minin Project
+# mini-cursor
