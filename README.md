@@ -1,2 +1,0 @@
-# mini-cursor
-# mini-cursor
